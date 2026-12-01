@@ -1,0 +1,23 @@
+
+**/node_modules/
+# Python
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+
+# Wagi i cache modeli
+**/models/
+**/checkpoints/
+**/.cache/
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+
+# Wygenerowane audio
+TTSService/output.wav
+TTSService/demo.wav
+
+TTSService/voices/*
+!TTSService/voices/.gitkeep
